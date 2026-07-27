@@ -1006,6 +1006,10 @@ main p.eyebrow,
     grid-template-columns: 1fr;
   }
 
+  .split-section {
+    display: grid;
+  }
+
   .hero-stats {
     gap: 14px;
   }
